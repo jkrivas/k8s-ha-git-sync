@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.0.19](https://github.com/jkrivas/k8s-ha-git-sync/compare/v1.0.18...v1.0.19) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update alpine docker tag to v3.25 ([#194](https://github.com/jkrivas/k8s-ha-git-sync/issues/194)) ([b67d234](https://github.com/jkrivas/k8s-ha-git-sync/commit/b67d234e8fd55ec791e250370ab8bdb9cb6c425f))
+* **deps:** update golang docker tag to v1.27.4 ([#188](https://github.com/jkrivas/k8s-ha-git-sync/issues/188)) ([3b40f24](https://github.com/jkrivas/k8s-ha-git-sync/commit/3b40f244e0de2edb2b563ae9f9985983aec9f7b1))
+* **deps:** update golang docker tag to v1.27.5 ([#196](https://github.com/jkrivas/k8s-ha-git-sync/issues/196)) ([bde1fd4](https://github.com/jkrivas/k8s-ha-git-sync/commit/bde1fd4ba0e63a5bdb2e729ed10ef4d92615944e))
+* **deps:** update kubernetes monorepo to v0.37.2 ([#186](https://github.com/jkrivas/k8s-ha-git-sync/issues/186)) ([e40a94e](https://github.com/jkrivas/k8s-ha-git-sync/commit/e40a94ec5759a23d20f8898f213407c1f809be65))
+* **deps:** update kubernetes monorepo to v0.37.4 ([#193](https://github.com/jkrivas/k8s-ha-git-sync/issues/193)) ([dae4184](https://github.com/jkrivas/k8s-ha-git-sync/commit/dae4184e4e0dbeaa80926b1010ba78e65e71f0d0))
+* **deps:** update module github.com/gogs/git-module to v1.8.10 ([#191](https://github.com/jkrivas/k8s-ha-git-sync/issues/191)) ([5759cd6](https://github.com/jkrivas/k8s-ha-git-sync/commit/5759cd6e34b9e70a447d6cba21953a6e18fe2f74))
+
 ## [1.0.18](https://github.com/jkrivas/k8s-ha-git-sync/compare/v1.0.17...v1.0.18) (2026-10-23)
 
 
