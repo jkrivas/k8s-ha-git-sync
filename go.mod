@@ -6,7 +6,7 @@ require (
 	github.com/gogs/git-module v1.8.10
 	github.com/prometheus/client_golang v1.25.0
 	github.com/sirupsen/logrus v1.10.2
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.0
 	k8s.io/apimachinery v0.37.4
 	k8s.io/client-go v0.37.4
 )
