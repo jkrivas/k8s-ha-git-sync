@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.20](https://github.com/jkrivas/k8s-ha-git-sync/compare/v1.0.19...v1.0.20) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update kubernetes monorepo to v0.38.0 ([#199](https://github.com/jkrivas/k8s-ha-git-sync/issues/199)) ([169aef8](https://github.com/jkrivas/k8s-ha-git-sync/commit/169aef8273d445aaf624ca6f7bf60d414614e544))
+
 ## [1.0.19](https://github.com/jkrivas/k8s-ha-git-sync/compare/v1.0.18...v1.0.19) (2026-12-11)
 
 
