@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.20](https://github.com/jkrivas/k8s-ha-git-sync/compare/v1.0.19...v1.0.20) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update kubernetes monorepo to v0.38.0 ([#199](https://github.com/jkrivas/k8s-ha-git-sync/issues/199)) ([169aef8](https://github.com/jkrivas/k8s-ha-git-sync/commit/169aef8273d445aaf624ca6f7bf60d414614e544))
+* **deps:** update module github.com/urfave/cli/v3 to v3.17.1 ([#197](https://github.com/jkrivas/k8s-ha-git-sync/issues/197)) ([a5eaaf3](https://github.com/jkrivas/k8s-ha-git-sync/commit/a5eaaf3c1a21fd3f84119deb8167ee0acc367523))
+
 ## [1.0.19](https://github.com/jkrivas/k8s-ha-git-sync/compare/v1.0.18...v1.0.19) (2026-12-11)
 
 
